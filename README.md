@@ -6,7 +6,7 @@ This application authenticates with Google via OAuth, uploads a CSV to Drive (au
 - Node.js 18+
 - A Google account
 
-## 2) Google Cloud Setup (5–8 min)
+## 2) Google Cloud Setup
 1. Go to Google Cloud Console → **APIs & Services** → **Enable APIs & Services**.
    - Enable **Google Drive API** and **Google Sheets API**.
 2. **OAuth consent screen**: External → fill app name, support email, add **test users** (your Gmail) → Save.
